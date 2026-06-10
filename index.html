@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VisaMapper — Real visa sponsorship data for tech jobs</title><link rel="canonical" href="https://h2652908721-collab.github.io/visamapper-eu-uk-tech-sponsorship/"><meta name="description" content="Real visa sponsorship data for tech jobs"><meta property="og:type" content="website"><meta property="og:title" content="VisaMapper — Real visa sponsorship data for tech jobs"><meta property="og:description" content="Real visa sponsorship data for tech jobs"><meta property="og:url" content="https://h2652908721-collab.github.io/visamapper-eu-uk-tech-sponsorship/">
+<style>
+:root{
+--ink:#0d1b2a;--ink2:#1b2b3f;--bg:#f5f8fb;--card:#ffffff;
+--navy:#13314f;--teal:#0e9488;--teal-d:#0b7d73;--safe:#0f9d6b;
+--muted:#5a6b7b;--line:#e3eaf1;--ring:rgba(14,148,136,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:980px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+/* —— 手机优先:默认就是窄屏布局 —— */
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.01em;display:flex;gap:7px;align-items:center}
+.logo .dot{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--teal),var(--navy));
+display:grid;place-items:center;color:#fff;font-size:.8rem}
+.nav-cta{background:var(--navy);color:#fff;padding:9px 16px;border-radius:9px;font-size:.85rem;
+text-decoration:none;font-weight:600;white-space:nowrap}
+.hero{padding:34px 0 8px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#e3f4f1;color:var(--teal-d);
+font-weight:600;font-size:.8rem;padding:6px 13px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(1.85rem,1.3rem+3.6vw,3.1rem);line-height:1.18;letter-spacing:-.02em;font-weight:820}
+h1 .hl{color:var(--teal-d)}
+.sub{font-size:clamp(1rem,.95rem+.5vw,1.2rem);color:var(--muted);margin:16px 0 26px}
+/* 表单:手机竖排,宽屏并排 */
+.form{display:flex;flex-direction:column;gap:10px;max-width:440px}
+.form input{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:14px 16px;
+font-size:16px;outline:none;background:#fff}
+.form input:focus{border-color:var(--teal);box-shadow:0 0 0 4px var(--ring)}
+.form button{width:100%;background:linear-gradient(135deg,var(--teal),var(--teal-d));color:#fff;border:0;
+padding:15px 22px;border-radius:11px;font-size:1.02rem;font-weight:700;cursor:pointer}
+.cta-sub{font-size:.85rem;color:var(--muted);margin-top:12px;display:flex;gap:6px;align-items:flex-start}
+.trust-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px;padding-top:22px;border-top:1px solid var(--line)}
+.trust-row span{font-size:.82rem;color:var(--muted);display:flex;gap:6px;align-items:center}
+.trust-row b{color:var(--teal-d)}
+section{padding:40px 0}
+.eyebrow{color:var(--teal-d);font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:clamp(1.4rem,1.1rem+1.8vw,2.1rem);letter-spacing:-.02em;margin-bottom:22px;font-weight:780}
+.pains{display:grid;gap:12px}
+.pain{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+border-radius:13px;padding:16px 18px}
+.pain .x{flex:none;width:26px;height:26px;border-radius:50%;background:#fdecec;color:#d4504a;
+display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.pain p{font-size:.98rem}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:22px}
+.card .tick{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#e3f4f1;
+color:var(--teal-d);font-weight:800;margin-bottom:12px}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.94rem}
+.steps{display:grid;gap:18px}
+.step{display:flex;gap:15px;align-items:flex-start}
+.step .sn{flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;
+display:grid;place-items:center;font-weight:800}
+.step .sc b{font-size:1.02rem}
+.step .sc p{color:var(--muted);font-size:.93rem;margin-top:2px}
+.proof{background:linear-gradient(135deg,var(--navy),var(--ink2));color:#eaf2f8;border-radius:18px;
+padding:32px 22px;text-align:center;margin:8px 0}
+.proof .tick{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;
+background:rgba(14,148,136,.25);color:#5fe3d4;font-size:1.3rem;font-weight:800;margin-bottom:14px}
+.proof p{font-size:clamp(1.05rem,.9rem+1vw,1.35rem);font-weight:650;max-width:30ch;margin:0 auto;line-height:1.5}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:650;cursor:pointer;font-size:1rem;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";color:var(--teal-d);font-weight:800;margin-right:10px}
+details[open] summary::before{content:"–"}
+details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+.foot-cta{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 22px;text-align:center;margin:8px 0}
+.foot-cta h2{margin-bottom:18px}
+.foot-cta .form{margin:0 auto}
+.seo{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.seo a,.seo span{font-size:.8rem;color:var(--muted);background:var(--card);border:1px solid var(--line);
+padding:7px 12px;border-radius:999px;display:inline-block;text-decoration:none}
+footer{padding:30px 0 48px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line);margin-top:32px}
+.disc{background:#fff8ec;border:1px solid #f4e3c1;color:#7a5c1e;border-radius:10px;
+padding:12px 14px;font-size:.82rem;margin-bottom:16px;line-height:1.55}
+/* —— 宽屏增强 —— */
+@media(min-width:680px){
+.hero{padding:56px 0 18px}
+.form{flex-direction:row;align-items:center}
+.form input{flex:1}
+.form button{width:auto;white-space:nowrap}
+.pains{grid-template-columns:1fr 1fr 1fr}
+.cards{grid-template-columns:1fr 1fr}
+section{padding:60px 0}
+}
+@media(min-width:980px){ .cards{grid-template-columns:repeat(4,1fr)} .steps{grid-template-columns:repeat(3,1fr)} }
+</style><script data-goatcounter="https://friday-lab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-ppa-signup-beacon>(function(){document.addEventListener("submit",function(e){var f=e.target;if(!f||!f.classList||!f.classList.contains("form"))return;try{var s=(location.pathname.split("/").filter(Boolean).pop()||"root");window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:"signup-"+s,title:"email signup",event:true});}catch(_){}},true);})();</script>
+</head><body>
+<div class="wrap">
+<header><div class="logo"><span class="dot">✓</span>VisaMapper</div>
+<a class="nav-cta" href="#join">Get Early Access</a></header>
+<div class="hero">
+<span class="badge">🛡 Real visa sponsorship data for tech jobs</span>
+<h1>Know before you apply: which companies actually sponsor visas</h1>
+<p class="sub">Search thousands of verified sponsorship records from Germany & UK. See real timelines, success rates, and HR response quality.</p>
+<div id="join"><form class="form" action="https://formsubmit.co/2734e0f49605680196bfc44f5cca0531" method="POST"><input type="hidden" name="_subject" value="VisaMapper — early access request"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="email" name="email" required placeholder="Enter your email — early access"><button type="submit">Get Early Access →</button></form></div>
+<p class="cta-sub">✓&nbsp;Free preview: 100+ top sponsoring companies searchable today</p>
+<div class="trust-row">
+<span>🔍 <b>Sources</b> cited</span><span>🔒 <b>Privacy</b>-safe</span><span>📋 <b>Free</b> beta</span>
+</div></div>
+<section><div class="eyebrow">Sound familiar?</div><h2>What you keep getting stuck on</h2>
+<div class="pains"><div class="pain"><span class="x">!</span><p>Contacting HR blindly with 95% ignore rate: wasting 3-6 months finding out a company doesn't sponsor</p></div><div class="pain"><span class="x">!</span><p>Job postings hide visa reality: no visibility into actual processing timelines or sponsorship approval rates</p></div><div class="pain"><span class="x">!</span><p>Researching manually: 20+ hours per week on scattered, outdated info about which companies hire with visa support</p></div></div></section>
+<section><div class="eyebrow">All in one place</div><h2>We lay out the risks for you</h2>
+<div class="cards"><div class="card"><span class="tick">✓</span><h3>Sponsorship Database</h3><p>Verified records: which companies sponsored, how many, which roles approved</p></div><div class="card"><span class="tick">✓</span><h3>Real Timelines</h3><p>Community-verified Blue Card and Skilled Worker processing times from actual applicants</p></div><div class="card"><span class="tick">✓</span><h3>HR Contact Intel</h3><p>Response rates and effectiveness scores from engineers who already applied</p></div><div class="card"><span class="tick">✓</span><h3>Visa Eligibility Check</h3><p>Instant: does this company + role = visa sponsorship eligible</p></div></div></section>
+<section><div class="eyebrow">3 steps</div><h2>How it works</h2><div class="steps"><div class="step"><div class="sn">1</div><div class="sc"><b>Search & filter</b><p>By visa type, city, tech role, and remote eligibility</p></div></div><div class="step"><div class="sn">2</div><div class="sc"><b>Review real data</b><p>Sponsorship history, actual processing timelines, HR success rates</p></div></div><div class="step"><div class="sn">3</div><div class="sc"><b>Apply with confidence</b><p>Target only companies that sponsor your visa type</p></div></div></div></section>
+<div class="proof"><span class="tick">✓</span><p>Launched with comprehensive data from German Federal Employment Agency & UK Home Office public records; building community verification with early users</p></div>
+<section><div class="eyebrow">FAQ</div><h2>You might be wondering</h2><details><summary>Where does this data come from?</summary><p>German Federal Employment Agency & UK Home Office public sponsorship records, plus verified community submissions from real visa applicants</p></details><details><summary>How current is the data?</summary><p>Public records updated monthly; community timelines refreshed weekly from verified user contributions</p></details><details><summary>Can I share my visa timeline?</summary><p>Yes—anonymous contributions strengthen the database and help future candidates make smarter decisions</p></details></section>
+<div class="foot-cta" id="join2"><h2>Know before you apply: which companies actually sponsor visas</h2>
+<form class="form form-big" action="https://formsubmit.co/2734e0f49605680196bfc44f5cca0531" method="POST"><input type="hidden" name="_subject" value="VisaMapper — early access request"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="email" name="email" required placeholder="Enter your email — early access"><button type="submit">Get Early Access →</button></form>
+<p class="cta-sub" style="justify-content:center">✓&nbsp;Free preview: 100+ top sponsoring companies searchable today</p></div>
+<div class="seo"><a href="seo/0.html">Blue Card sponsoring companies Germany list 2026</a><a href="seo/1.html">UK Skilled Worker Visa sponsoring tech companies</a><a href="seo/2.html">German software companies hiring remote with visa sponsorship</a><a href="seo/3.html">How long does Blue Card visa actually take</a><a href="seo/4.html">Which London tech companies sponsor visa applications</a><a href="seo/5.html">Tech visa success rate: which companies approve sponsorship</a></div>
+<footer><div class="disc">⚠️ Information tool aggregating public sponsorship records and community reports. Not legal advice. Verify with official sources (German Federal Employment Agency, UK Home Office) and consult licensed immigration attorneys for your situation.</div>© VisaMapper · Beta — demand-validation page</footer>
+</div></body></html>
